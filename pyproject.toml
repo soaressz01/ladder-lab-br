@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ladder-lab-br"
+version = "0.1.0"
+description = "Simulador didático de lógica Ladder (CLP/PLC) em Python, com documentação em português para estudantes de automação industrial."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Daniel Rodrigues Soares Filho" }]
+keywords = ["plc", "clp", "ladder", "automacao-industrial", "educacao"]
+
+[tool.setuptools]
+packages = ["ladder_lab"]
